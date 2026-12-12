@@ -1,0 +1,8 @@
+execution_mode,metric,count,min_ms,avg_ms,p50_ms,p95_ms,p99_ms,max_ms
+demo,ttfab_ms,15,69.472,72.821,72.061,76.75,77.091,77.176
+demo,barge_in_latency_ms,15,47.463,87.894,87.584,123.663,124.334,124.501
+demo,vad_processing_ms,78,0.507,0.877,0.789,1.345,2.097,3.515
+demo,video_frame_processing_ms,30,2.421,3.374,2.821,3.709,12.7,16.332
+demo,ai_inference_ms,15,62.603,66.51,66.535,69.892,70.263,70.356
+demo,audio_chunk_delivery_ms,2865,0.452,0.782,0.699,1.393,1.543,3.358
+demo,ws_message_processing_ms,88,0.045,0.31,0.107,1.372,1.549,1.625
